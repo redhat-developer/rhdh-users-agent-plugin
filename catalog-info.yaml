@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rhdh-users-agent-plugin
+  title: RHDH agent-client companion
+  description: Collection of agent skills for adopting and using Red Hat Developer Hub.
+  annotations:
+    github.com/project-slug: redhat-developer/rhdh-users-agent-plugin
+    backstage.io/source-location: url:https://github.com/redhat-developer/rhdh-users-agent-plugin/
+spec:
+  type: agent-client-tool
+  lifecycle: production
+  owner: group:default/rhdh-ai
+  system: rhdh-ai-integrations
